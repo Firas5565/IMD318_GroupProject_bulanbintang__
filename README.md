@@ -74,7 +74,7 @@ How to View the Website
 
 Visit the published website using the link below:
 
-Live Website: (https://2024912735-dev.github.io/Bulan-Bintang-Website/)
+Live Website: (https://firas5565.github.io/IMD318_GroupProject_bulanbintang__/)
 
 Project Purpose
 
