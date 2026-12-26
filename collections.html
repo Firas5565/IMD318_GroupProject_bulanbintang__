@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Bulan Bintang</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo">☾ BULAN BINTANG</a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-expanded="false" aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="collections.html">Collections</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- COLLECTIONS HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">EXPLORE OUR STYLE</p>
+            <h1>Find Your Perfect Raya Match.</h1>
+            <p class="hero-description">
+                Discover clothing collections for men, women
+                and children. Find colours that bring the whole
+                family together.
+            </p>
+            <a href="#colour-explorer" class="primary-button">
+                Explore Colours
+            </a>
+            <a href="#shop" class="primary-button">
+                Shop Collections
+            </a>
+        </div>
+
+        <div class="hero-stars">✦　·　✧　·　✦</div>
+        <div class="moon-decoration">☾</div>
+    </section>
+
+    <!-- COLLECTION INTRODUCTION -->
+    <section class="introduction">
+        <p class="section-label">OUR COLLECTIONS</p>
+        <h2>Style for Everyone</h2>
+        <p class="section-description">
+            Explore a variety of traditional and modern clothing
+            designed for different members of the family.
+            From everyday styles to special celebrations,
+            discover a look that suits you.
+        </p>
+    </section>
+
+    <!-- COLOUR EXPLORER -->
+    <section class="featured" id="colour-explorer">
+        <p class="section-label">SEDONDON COLOUR EXPLORER</p>
+        <h2>One Colour, One Family.</h2>
+
+        <p class="section-description">
+            Choosing matching outfits for Raya can be easier.
+            Select your favourite colour below and start
+            exploring your family's matching look.
+        </p>
+
+        <div class="collection-cards">
+
+            <div class="collection-card">
+                <div class="card-icon">🟢</div>
+                <h3>Green</h3>
+                <p>A fresh and elegant choice for the family.</p>
+                <button class="primary-button colour-button"
+                    data-colour="Green">
+                    Explore Green
+                </button>
+            </div>
+
+            <div class="collection-card">
+                <div class="card-icon">🔵</div>
+                <h3>Blue</h3>
+                <p>A calm and classic colour for every occasion.</p>
+                <button class="primary-button colour-button"
+                    data-colour="Blue">
+                    Explore Blue
+                </button>
+            </div>
+
+            <div class="collection-card">
+                <div class="card-icon">🟣</div>
+                <h3>Purple</h3>
+                <p>A graceful colour for a coordinated family look.</p>
+                <button class="primary-button colour-button"
+                    data-colour="Purple">
+                    Explore Purple
+                </button>
+            </div>
+
+        </div>
+
+        <!-- SELECTED COLOUR RESULT -->
+       <div class="family-feature" id="colour-result">
+
+    <div class="family-text">
+        <p class="section-label">YOUR SELECTED COLOUR</p>
+
+        <h2 id="selected-colour">Choose Your Family Colour</h2>
+
+        <p id="colour-description">
+            Select one of the colours above to see
+            your matching family outfit collection.
+        </p>
+
+        <p><strong>Men:</strong> Matching men's collection</p>
+        <p><strong>Women:</strong> Matching women's collection</p>
+        <p><strong>Kids:</strong> Matching children's collection</p>
+    </div>
+
+    <div class="family-decoration">✦ ☾ ✦</div>
+
+    <div class="colour-preview">
+        <img
+            id="colour-image"
+            src="images/collections/green-preview.png"
+            alt="Selected family outfit colour preview"
+        >
+    </div>
+
+</div>
+    </section>
+        <!-- FAMILY COLLECTION SHOP -->
+        <section class="featured purchase-section" id="shop">
+            <p class="section-label">SHOP THE COLLECTION</p>
+            <h2>Find a Look for Everyone</h2>
+            <p class="section-description">
+                Choose a size and colour for each collection, then add your selection to the cart.
+                Prices shown are sample prices for this academic website.
+            </p>
+
+            <div class="collection-cards product-cards">
+                <article class="collection-card product-card"
+                    data-product="Baju Melayu" data-price="299">
+                    <div class="swipe-gallery" role="region" aria-label="Baju Melayu photo gallery">
+                        <div class="swipe-gallery-track" tabindex="0"
+                            aria-label="Swipe through Baju Melayu photos">
+                            <img src="images/collections/men-baju-melayu-lilac.jpg"
+                                alt="Lilac Baju Melayu with patterned sampin">
+                            <img src="images/collections/men-baju-melayu-navy.png"
+                                alt="Navy Baju Melayu with light sampin">
+                            <img src="images/collections/men-baju-melayu-green.png"
+                                alt="Green Baju Melayu with patterned sampin">
+                        </div>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-prev"
+                            aria-label="Previous Baju Melayu photo">‹</button>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-next"
+                            aria-label="Next Baju Melayu photo">›</button>
+                    </div>
+                    <h3>Baju Melayu</h3>
+                    <p>Traditional men's style for every celebration.</p>
+                    <p class="product-price">RM 299.00</p>
+                    <label for="men-size">Size</label>
+                    <select id="men-size" class="product-size">
+                        <option value="">Choose size</option>
+                        <option>S</option><option>M</option><option>L</option>
+                        <option>XL</option><option>XXL</option>
+                    </select>
+                    <label for="men-colour">Colour</label>
+                    <select id="men-colour" class="product-colour">
+                        <option value="">Choose colour</option>
+                        <option>Green</option><option>Blue</option><option>Purple</option>
+                    </select>
+                    <label for="men-quantity">Quantity</label>
+                    <select id="men-quantity" class="product-quantity">
+                        <option>1</option><option>2</option><option>3</option>
+                        <option>4</option><option>5</option>
+                    </select>
+                    <button type="button" class="primary-button add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="collection-card product-card"
+                    data-product="Baju Kurung" data-price="329">
+                    <div class="swipe-gallery" role="region" aria-label="Baju Kurung photo gallery">
+                        <div class="swipe-gallery-track" tabindex="0"
+                            aria-label="Swipe through Baju Kurung photos">
+                            <img src="images/collections/women-baju-kurung-mint.jpg"
+                                alt="Mint Baju Kurung with matching hijab">
+                            <img src="images/collections/women-baju-kurung-blue.jpg"
+                                alt="Blue Baju Kurung GLAM design">
+                            <img src="images/collections/women-baju-kurung-lilac.jpg"
+                                alt="Lilac Baju Kurung with matching hijab">
+                        </div>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-prev"
+                            aria-label="Previous Baju Kurung photo">‹</button>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-next"
+                            aria-label="Next Baju Kurung photo">›</button>
+                    </div>
+                    <h3>Baju Kurung</h3>
+                    <p>Elegant Baju Kurung for every celebration.</p>
+                    <p class="product-price">RM 329.00</p>
+                    <label for="women-size">Size</label>
+                    <select id="women-size" class="product-size">
+                        <option value="">Choose size</option>
+                        <option>XS</option><option>S</option><option>M</option>
+                        <option>L</option><option>XL</option><option>XXL</option>
+                    </select>
+                    <label for="women-colour">Colour</label>
+                    <select id="women-colour" class="product-colour">
+                        <option value="">Choose colour</option>
+                        <option>Mint</option><option>Blue</option><option>Lilac</option>
+                    </select>
+                    <label for="women-quantity">Quantity</label>
+                    <select id="women-quantity" class="product-quantity">
+                        <option>1</option><option>2</option><option>3</option>
+                        <option>4</option><option>5</option>
+                    </select>
+                    <button type="button" class="primary-button add-to-cart">Add to Cart</button>
+                </article>
+
+                <article class="collection-card product-card"
+                    data-product="Kids' Outfit" data-price="179">
+                    <div class="swipe-gallery" role="region"
+                        aria-label="Kids' collection photo gallery">
+                        <div class="swipe-gallery-track" tabindex="0"
+                            aria-label="Swipe through kids' collection photos">
+                            <img src="images/collections/kids-family-green.jpg"
+                                alt="Family wearing matching green Raya outfits">
+                            <img src="images/collections/kids-family-purple.jpg"
+                                alt="Family wearing matching purple Raya outfits">
+                            <img src="images/collections/kids-siblings-blue.jpg"
+                                alt="Children wearing matching blue traditional outfits">
+                        </div>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-prev"
+                            aria-label="Previous kids' collection photo">‹</button>
+                        <button type="button" class="swipe-gallery-control swipe-gallery-next"
+                            aria-label="Next kids' collection photo">›</button>
+                    </div>
+                    <h3>Kids' Collection</h3>
+                    <p>Comfortable styles for the little ones.</p>
+                    <p class="product-price">RM 179.00</p>
+                    <label for="kids-size">Size</label>
+                    <select id="kids-size" class="product-size">
+                        <option value="">Choose size</option>
+                        <option>2 years</option><option>4 years</option>
+                        <option>6 years</option><option>8 years</option>
+                        <option>10 years</option><option>12 years</option>
+                    </select>
+                    <label for="kids-colour">Colour</label>
+                    <select id="kids-colour" class="product-colour">
+                        <option value="">Choose colour</option>
+                        <option>Green</option><option>Blue</option><option>Purple</option>
+                    </select>
+                    <label for="kids-quantity">Quantity</label>
+                    <select id="kids-quantity" class="product-quantity">
+                        <option>1</option><option>2</option><option>3</option>
+                        <option>4</option><option>5</option>
+                    </select>
+                    <button type="button" class="primary-button add-to-cart">Add to Cart</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="introduction cart-section" id="cart">
+            <p class="section-label">YOUR ORDER</p>
+            <h2>Shopping Cart <span id="cart-count">(0)</span></h2>
+            <p id="cart-empty">Your cart is empty. Choose an item from the collections above.</p>
+            <ul id="cart-items" class="cart-items" aria-live="polite"></ul>
+            <div id="cart-totals" class="cart-totals" hidden>
+                <p>Subtotal: <strong id="cart-subtotal">RM 0.00</strong></p>
+                <p>Delivery: <strong id="delivery-cost">RM 10.00</strong></p>
+                <p class="cart-total">Total: <strong id="cart-total">RM 0.00</strong></p>
+            </div>
+
+            <form id="checkout-form" class="checkout-form" hidden>
+                <h3>Checkout Details</h3>
+                <p class="checkout-note">Demo checkout only. No payment will be charged or processed.</p>
+                <label for="customer-name">Full name</label>
+                <input id="customer-name" name="name" autocomplete="name" required>
+                <label for="customer-email">Email</label>
+                <input id="customer-email" name="email" type="email" autocomplete="email" required>
+                <label for="customer-phone">Phone number</label>
+                <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+                <label for="customer-address">Delivery address</label>
+                <textarea id="customer-address" name="address" autocomplete="street-address" required></textarea>
+
+                <fieldset>
+                    <legend>Payment method (demo)</legend>
+                    <label><input type="radio" name="payment" value="Online banking" required> Online banking</label>
+                    <label><input type="radio" name="payment" value="Card"> Card</label>
+                    <label><input type="radio" name="payment" value="Cash on delivery"> Cash on delivery</label>
+                </fieldset>
+                <button type="submit" class="primary-button">Place Demo Order</button>
+            </form>
+            <p id="order-message" class="order-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- SHOPPING INFORMATION -->
+    <section class="introduction">
+        <p class="section-label">READY TO EXPLORE?</p>
+        <h2>Find Your Family's Style</h2>
+
+        <p class="section-description">
+            This checkout is a student project demo and does not process real payments.
+            Visit Bulan Bintang's official website for actual product availability and purchases.
+        </p>
+
+        <a href="https://www.bulan-bintang.com.my/"
+            target="_blank" rel="noopener noreferrer"
+            class="primary-button">
+            Visit Official Store
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="index.html" class="footer-logo">☾ BULAN BINTANG</a>
+        <p>Celebrate Together, Shine Together.</p>
+        <p class="copyright">
+            © 2026 Academic Website Project. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
